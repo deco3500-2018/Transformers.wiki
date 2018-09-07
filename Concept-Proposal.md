@@ -27,11 +27,11 @@ The first is to build an application which can track the time that user spends o
 The second is to create a watch that the user can wear and connect it to the mobile phone, the watch can track the time that user spends on social media applications that downloaded in the mobile phone, once user spends too much time on those applications, the watch will vibrate to remind the user to quit those applications and focus on their works.
 
 ## Existing solutions
-1.  SPACE.
+### 1.  SPACE.
 SPACE is an application that can help the user to break phone addiction by tracking your time of using your mobile phone. After answering several questions about the user’s phone habits, the system will define the type of user according to the answers. In light of the type, the system will offer the user a recommended goal of their daily time that they plan to spend on the mobile phone, comparing the goal and the real usage, the user can realise how much time they waste on the phone and may change their behaviour. The concept is great, and the application is easy to use, the only drawback that we noticed is that the application does not have a real way to reduce the time that people waste on the phone.
-2.  BreakFree
+### 2.  BreakFree
 This interesting point of this application is that it will give you an addiction score according to the user’s daily usage of the phone, and if user tap on that score, they can see the usage statistics of their phone, for example, user can see the time that they spend on Facebook, Instagram and realise they may spend too much time on the social media. Also, we noticed that this application could help parents to monitor their child’s time spent on the phone, which is an efficient way to help youngster use their time wisely.
-3.  Flipd
+### 3.  Flipd
 Flipd is an application helps people save their time to focus on their work. Different from the SPACE and BreakFree, this application can lock the phone if users want. Furthermore, Flipd offers a platform where the user can challenge their friends or colleagues about their time saved, and users can see the ranking, which can encourage them to save more time and reduce their time on mobile phone.
 
 ## Target Audience
@@ -62,13 +62,13 @@ After the mid-semester break commences, as the final stage of the project shall 
 
 # Method/Approaches
 
-1.Literature Research
+## 1.Literature Research
 We are going to start with literature research, and in this process, we will talk about space in depth based on the domain determination direction. Through the collection and comparison of different types and research focus of the literature, the original stage of the academic investigation. We hope this way to understand the current social phenomenon of mobile phone addiction to research, and combined with time-consuming social media direction to do in-depth research. At the same time, this is the most effective way for us to get an in-depth understanding of a field study in the shortest period. 
 
-2.Existing System Research
+## 2.Existing System Research
 At this stage, we will collect and compare the different existing procedures. These programs will have a very high degree of relevance to our Domain, or a solution or method that has been proposed. We will experience these programs in practice by downloading or manipulating them and documenting each person's feelings and feedback. We want to be inspired by this comparative approach and experience to solve problems or to iterate and improve from existing research.
 
-3.Design Survey
+## 3.Design Survey
 We will complete the design survey in this step based on the previous experience and inspiration. In this process, we will use different investigative methods to design the variables and methods of investigation according to the characteristics of the target user group. In the plan, we will conduct design surveys in the form of questionnaires, direct observations and face-to-head interviews to collect enough research samples and data primarily. Besides, we will analyse and discuss the actual data and feedback collected, and conduct quantitative and qualitative analysis to find insightful design direction by analysing the results. It is also an essential way for us to explore the viability of our solutions by exploring the real response of users to the big social media that is addicted to mobile phones.
 
 4.Design Protptype
