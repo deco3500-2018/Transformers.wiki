@@ -2,27 +2,8 @@
 Mobile devices have been widely used in recent years, and the popularity of smartphones has increased significantly. Initially, our teammates belong to the different domain, and then we voted for our project domain which is the mobile addiction since all teammates get empathy feeling about the obsessive use of mobile devices. The intent of this project is trying to evoke people’s self-awareness of mobile addiction, and also the purpose of our concept is reducing youngster spending too much time on social media. Accordingly, our team plan to build a system that tracking the usage time on users’ mobile devices and remind them of over addicted to the mobile.
 
 # Introducing the Team      
-Shiqi Zheng  44872863
-Master student in Interaction Design and background with landscape design.
-
-Strength: UX Design
-UI Design, Prototyping,
-Project Guidance
-
-Yue Feng 45128026
-Study master of Interaction Design in UQ, background with video editing.
-
-Strength: UX Design, UI Design, Prototyping
-
-Siying Hu 44165565
-Master student in Interaction Design and background with Accounting.
-
-Strength: UX/UI Design, Front-End development, Node js
-
-Muhammad Afiq Ainuddin Mohd Khashim 44641171
-Bachelor degree student majoring in Software Engineering. Keen to learn and try something new as a part of my learning process.
-
-Strength: Java Programming (Object - Oriented), Software Testing
+![](https://github.com/deco3500-2018/Transformers/blob/master/introducing%20the%20team%201.png?raw=true)
+![](https://github.com/deco3500-2018/Transformers/blob/master/introducing%20the%20team2.png?raw=true)
 
 # Domain/Problem Space 
 
@@ -68,7 +49,8 @@ Due to our target audience focus on teenagers, we create a sample scenario based
 
 # Plan of Work 
 In order to create milestone for teammates clearly understand our each phase of prototype and a clear division of labor. Therefore, we distribute tasks into different parts for teammates to comprehend each one’s goals. Finally, we will try the best to achieve our project for each step.
-
+![](https://github.com/deco3500-2018/Transformers/blob/master/plan%20of%20work%201.png?raw=true)
+![](https://github.com/deco3500-2018/Transformers/blob/master/plan%20of%20work2.png?raw=true)
 The initial project idea and analysis should be started at Week 6 in the workshop session. In this phase, the team required to start writing the proposal for the proposed idea and the team contract. The team need to submit proposal and the team contract in the GitHub repository as the beginning of the project.
  
 In week 7, the team shall present the idea during the workshop session for about 5 minutes with a maximum of 5 slides as the presentation aid. Any idea improvement and critics will be recorded to enhance the idea of the project.
@@ -114,6 +96,7 @@ Also because of the different backgrounds and the native language used, the team
 
 
 ## Within the Project
+![](https://github.com/deco3500-2018/Transformers/blob/master/within%20in%20the%20team2.png?raw=true)
 ## Strengths
 This project is mainly related to the problem of mobile addiction and social media addiction, so the advantage lies in the applicability and flexibility of the project, and is a common phenomenon in modern society. The social phenomenon of digital production addiction has already occurred and lasted for a long time, so there are a lot of completed research results and data analysis available for us to access and reference. Moreover, based on this, we can put forward more effective solutions or improve the existing solutions to make these solutions more adaptable to people's new usage habits. Besides, our target group is the youngster, this part of the target user base is large, and the user groups are widely distributed, and they are the primary source of social phenomena. A powerful user base can help us conduct a field survey of the project, and the results of the survey data analysis (such as quantitative quantification) are more accurate.
 
