@@ -9,19 +9,19 @@
 
 **Interview data:**
 > Interviewee 1:
-Yes, even now
-Spend most of time on mobile, no matter is on classes or in spare time
-unwilling to study or to do anything then cause to kill time by mobile and found that mobile is quite interesting, eventually get addicted to it.
-utilise time management applications (i.e. Forest, iHour) to force myself to shorten the time spent on mobile.
-i will watch TV in my most of time. Just don’t want to do the academic stuff.
+1. Yes, even now
+2. Spend most of time on mobile, no matter is on classes or in spare time
+3. unwilling to study or to do anything then cause to kill time by mobile and found that mobile is quite interesting, eventually get addicted to it.
+4. utilise time management applications (i.e. Forest, iHour) to force myself to shorten the time spent on mobile.
+5. i will watch TV in my most of time. Just don’t want to do the academic stuff.
 
 > Interviewee 2:
-yes. i like social media like Instagram.
-like i can do anything on mobile phone. Spend too much time on my smartphone. Almost 18hrs a day or more.
-stress, need to use phone to relax; social isolation; something that i have to do on my phone, such as group discussing online; E-Reading.
-Yes, but failed. I used an app which can lock your phone, only you answer a difficult question correctly, you can unlock your phone. But i deleted the App at last.
-Maybe watch TV, play the laptop, go out with friends, do some exercise with friends or family.
-prefer real life relationship, because only the real friends can company with you when you feel sad, and they can give you true feelings.
+1. yes. i like social media like Instagram.
+2. like i can do anything on mobile phone. Spend too much time on my smartphone. Almost 18hrs a day or more.
+3. stress, need to use phone to relax; social isolation; something that i have to do on my phone, such as group discussing online; E-Reading.
+4. Yes, but failed. I used an app which can lock your phone, only you answer a difficult question correctly, you can unlock your phone. But i deleted the App at last.
+5. Maybe watch TV, play the laptop, go out with friends, do some exercise with friends or family.
+6. prefer real life relationship, because only the real friends can company with you when you feel sad, and they can give you true feelings.
 
 > Interviewee 3:
 1.    Yes. There is a period time I addicted to the mobile much. During that period, I had nothing to do at that time, only could watch the mobile.
@@ -50,11 +50,11 @@ I prefer build the friendship in real world, online friendship is easier to make
 6. I prefer to make friends in real life, because I can talk or eat and play together in reality. If you are a friend on the web, you may be limited to discussing things that are of common interest.
 
 > Interviewee 6:
-Not really;
-habitual behavior, due to daily check their information on the phone;
-time-consuming, people are more likely use social media to communicate with friends and family instead of real world;
-use the application to remind myself in setting period;
-sleep and travel.
+1. Not really;
+2. habitual behavior, due to daily check their information on the phone;
+3. time-consuming, people are more likely use social media to communicate with friends and family instead of real world;
+4. use the application to remind myself in setting period;
+5. sleep and travel.
 
 **Questionnaire Raw Data**
 
