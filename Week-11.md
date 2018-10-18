@@ -6,3 +6,4 @@ Raw data:
 
 Sketch of our adjusted idea:
 ![](https://github.com/deco3500-2018/Transformers/blob/master/WechatIMG630.jpeg?raw=true)
+![](https://github.com/deco3500-2018/Transformers/blob/master/WechatIMG631.jpeg?raw=true)
