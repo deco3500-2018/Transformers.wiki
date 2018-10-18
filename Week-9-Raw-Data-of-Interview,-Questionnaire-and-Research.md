@@ -60,8 +60,8 @@ I prefer build the friendship in real world, online friendship is easier to make
 
 https://docs.google.com/forms/d/17QEzWz4IvKj70liEtDdCs-ezepiGnZjkUMoPMUk9bgU/edit
 
-**Research**
+**Research Insights**
 1. interpersonal relationship: maintain the relationship and build new friendship online instead of the real world;
 2. habitual behaviour: daily behaviour and unconsciously check information on the phone;
-3. emotional design: social&mobile theory;
+3. emotional design: social&mobile theory, enhance the user's positive communication and emotional experience;
 4. attachment style: depressed, shyness and other negative emotions.
