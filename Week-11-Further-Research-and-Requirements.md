@@ -1,5 +1,5 @@
 # Futher Research:
-## Social Textires  
+## Social Textiles  
 http://judithamores.com/social-textiles/
 ![](https://github.com/deco3500-2018/Transformers/blob/master/Screen%20Shot%202018-10-18%20at%2016.32.23.png?raw=true)
 ![](https://github.com/deco3500-2018/Transformers/blob/master/Screen%20Shot%202018-10-18%20at%2016.32.32.png?raw=true)
