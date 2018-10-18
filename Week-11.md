@@ -3,3 +3,5 @@ https://docs.google.com/forms/d/e/1FAIpQLSfS5-hYqTIO_YA8Up3U0pAssdgXMdhxzUuLfThZ
 
 Raw data:
 ![](https://github.com/deco3500-2018/Transformers/blob/master/WechatIMG3477.jpeg?raw=true)
+
+Sketch of our adjusted idea:
