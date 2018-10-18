@@ -6,3 +6,8 @@
 [if interviewee talked about social media addiction, we can ask about additional question. For instance: what purpose for you to use social media?  if mentioned interpersonal relationship, you can ask: Do you prefer to build online friendship or in real world? if online,why?] 
 
 https://docs.google.com/forms/d/17QEzWz4IvKj70liEtDdCs-ezepiGnZjkUMoPMUk9bgU/edit
+
+![](https://github.com/deco3500-2018/Transformers/blob/master/Screen%20Shot%202018-09-21%20at%2013.56.35.png?raw=true)
+![](https://github.com/deco3500-2018/Transformers/blob/master/Screen%20Shot%202018-09-21%20at%2013.56.29.png?raw=true)
+![](https://github.com/deco3500-2018/Transformers/blob/master/Screen%20Shot%202018-09-21%20at%2013.56.17.png?raw=true)
+![](https://github.com/deco3500-2018/Transformers/blob/master/Screen%20Shot%202018-09-21%20at%2013.56.06.png?raw=true)
