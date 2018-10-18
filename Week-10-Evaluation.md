@@ -34,3 +34,13 @@ User seems like not satisfied our prototype at all. facial emotion always looks 
 > Observation: 
 
 Homepage seems complex for user to user and he spent unexpected time on “time usage” page to scan his own line chart and do not know how to click jump to another page.
+
+> Interview 4:
+1. Similar to an application that I used before, I think it is not that attractive, and I do not like an application that force me to do things. 
+2. A little bit complex for me, the calendar page is not necessary, and it makes me feel confused, and the catalogue page is complicated since there are too many different catalogues and icons. The colours that used make me want to sleep, and those kind of colours cannot make me aware that I am overused my phone, colour like red could be used to remind me.
+3. Not really, because I am addicted to social media, so I would not like to download this application to block social media. And this application is too boring to use, not attractive at all. If I download this application, I will ignore it maybe.
+4. Attend more outdoor activities, since when I take part in those activities, I will forget to use my smartphone temporarily.
+
+>Observation:
+
+
