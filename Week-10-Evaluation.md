@@ -43,6 +43,8 @@ Homepage seems complex for user to user and he spent unexpected time on “time 
 
 >Observation:
 
+The user can use the login page smoothly, but when she saw the catalogue page, she looks confused and stare at the screen. Check the data quickly, but confused about the calendar page, try to tap on the date on the calendar, but nothing appeared. Stared at the lock page for about 10 seconds and asked me about it since there are no tips here to tell her the purpose of this page.
+
 > Interview 5:
 1. This is much like the application of the tree, which mainly locks the user to use the phone. If I do not focus on studying or working according to the required time, I am equivalent to using failure.  
 2. Yes. There are some difficulties in using them. If no one explained the specific content first, I would be very confused about what to do. At the same time, if I have an emergency, how can I pick up the phone with it? This is a problem for my normal use.
