@@ -15,6 +15,7 @@ Welcome to the Transformers wiki!
 ### Week 11
 * General Research
 * Online survey
+* Requirements
 * Revise the concept 
 * Sketch scenario of use
 
