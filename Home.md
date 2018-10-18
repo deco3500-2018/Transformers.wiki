@@ -1,1 +1,23 @@
 Welcome to the Transformers wiki!
+
+## Process
+### Week 9
+* General Research
+* Interview
+* Online Survey
+* Low-fidelity prototype (Adobe XD)
+
+### Week 10
+* Test Low-fidelity prototype
+* Analyse the raw data from the test
+* Feedback from test
+
+### Week 11
+* General Research
+* Online survey
+* Revise the concept 
+* Sketch scenario of use
+
+### Week 12
+* Development
+* User testing
