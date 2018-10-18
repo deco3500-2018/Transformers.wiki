@@ -43,4 +43,25 @@ Homepage seems complex for user to user and he spent unexpected time on “time 
 
 >Observation:
 
+> Interview 5:
+1. This is much like the application of the tree, which mainly locks the user to use the phone. If I do not focus on studying or working according to the required time, I am equivalent to using failure.  
+2. Yes. There are some difficulties in using them. If no one explained the specific content first, I would be very confused about what to do. At the same time, if I have an emergency, how can I pick up the phone with it? This is a problem for my normal use.
+3. No, because every time I have to choose a locked application according to the situation, this way of use is too troublesome.  
+4. Increase real-life group activities or exchange opportunities, such as taking part in physical exercise.
+				
+
+> Observation:
+
+The stage after entering the homepage is where the user consumes the most time, because the user does not know how to proceed to the next step. Also, because there are too many catalogs on the home page, users need time to interpret the content.
+
+> Interview 6:
+1. Difficult to use, the interface of this application is very ugly. Why is there such an anti-human design.  
+2. Yes,, I don't understand why I have to lock my phone in this way, and I don't know why this is the way to reduce the time it takes to use the phone.  
+3. Don't want to. Because this approach applies to children, what is the difference between this application and parental control. If this is done by telling the user how long the screen is using, what is the difference between the "screen" alert function that comes with the phone now? This program does not have any particularity that deserves my consideration.  
+4. Arrange some things that you can do without a mobile phone. such as liberating your own hands, to do yoga or manual and so on.	
+
+> Observation:
+
+Users in the use of the process of constantly asking about functions and content, but also very concerned about the entire use of the interface. Each stage and step was asked by the project organizer for a long time and the experience was very bad throughout the process.
+
 
