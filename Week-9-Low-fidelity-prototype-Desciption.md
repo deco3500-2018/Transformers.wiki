@@ -7,4 +7,5 @@ The system divides the applications on the smartphone to several catalogues. (we
 ![](https://github.com/deco3500-2018/Transformers/blob/master/Screen%20Shot%202018-09-21%20at%2013.56.35.png?raw=true)
 ![](https://github.com/deco3500-2018/Transformers/blob/master/Screen%20Shot%202018-09-21%20at%2013.56.29.png?raw=true)
 ![](https://github.com/deco3500-2018/Transformers/blob/master/Screen%20Shot%202018-09-21%20at%2013.56.17.png?raw=true)
+Through the line chart, user comprehends how much time usage during a day in a different category. Due to our system categorize all applications on the smartphone, which users know that they spend different specific time usage and analysis their usage. Also, they could check the specific day and month in the calendar.
 ![](https://github.com/deco3500-2018/Transformers/blob/master/Screen%20Shot%202018-09-21%20at%2013.56.06.png?raw=true)
