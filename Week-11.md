@@ -5,3 +5,4 @@ Raw data:
 ![](https://github.com/deco3500-2018/Transformers/blob/master/WechatIMG3477.jpeg?raw=true)
 
 Sketch of our adjusted idea:
+![](https://github.com/deco3500-2018/Transformers/blob/master/WechatIMG630.jpeg?raw=true)
