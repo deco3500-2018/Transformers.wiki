@@ -4,9 +4,60 @@
 3. What causes the addictive cycle?
 4. Have you ever try to use some methods to avoid that situation happened? Tell your experience about that.
 5. Have you ever image that if you do not have mobile phone, what will you do most time of a day?
+
 [if interviewee talked about social media addiction, we can ask about additional question. For instance: what purpose for you to use social media?  if mentioned interpersonal relationship, you can ask: Do you prefer to build online friendship or in real world? if online,why?] 
 
+**Interview data:**
+> Interviewee 1:
+Yes, even now
+Spend most of time on mobile, no matter is on classes or in spare time
+unwilling to study or to do anything then cause to kill time by mobile and found that mobile is quite interesting, eventually get addicted to it.
+utilise time management applications (i.e. Forest, iHour) to force myself to shorten the time spent on mobile.
+i will watch TV in my most of time. Just don’t want to do the academic stuff.
+
+> Interviewee 2:
+yes. i like social media like Instagram.
+like i can do anything on mobile phone. Spend too much time on my smartphone. Almost 18hrs a day or more.
+stress, need to use phone to relax; social isolation; something that i have to do on my phone, such as group discussing online; E-Reading.
+Yes, but failed. I used an app which can lock your phone, only you answer a difficult question correctly, you can unlock your phone. But i deleted the App at last.
+Maybe watch TV, play the laptop, go out with friends, do some exercise with friends or family.
+prefer real life relationship, because only the real friends can company with you when you feel sad, and they can give you true feelings.
+
+> Interviewee 3:
+1.    Yes. There is a period time I addicted to the mobile much. During that period, I had nothing to do at that time, only could watch the mobile.
+2.    Mobile definition is keep using and watching the phone everyday. If people have spare time, they will pick up their phones and spend all time on it.
+3.    I think the boredom cause the addictive cycle. People will find something new from mobile.
+4.    I will let myself busy and away from the mobile physically by reading some books or learn something to distract.
+5.    I couldn't live without mobile a day, but if it happens, I will try to read a book, do some handwork, do homework to make the life more meaningful.
+6.    Do you prefer to build online….?
+I prefer build the friendship in real world, online friendship is easier to make friends, but not that real. Because you couldn’t observe the emotions that the people you chat with. It greatly reduce the authenticity when you making friends.
+
+
+> Interviewee 4:
+1. Yes, I can play my cell phone now whenever I have free time.  
+2. Spend more time on the phone every day than I do in class.  
+3. I have no good self-control. Mostly, I don't know why I have to touch my cell phone when I'm free, but it has become a particularly scary habit.  
+4. Generally not, because I know that I should study or should focus on time can not play mobile phone.  
+5. So I'll have some free time, I can go out for a walk after I get up, and so on, there are many things to do.  
+6. Because a lot of people in addition to school hours, need to contact in the spare time, so I will use the social media app. Of course, I prefer real friends, because I do not think that friends need too much, in real life can be good friends.
+
+> Interviewee 5:
+1. Yes, often.  
+2. Walking on the road will also be ready to take out the phone to see, even if they do not have any message prompts.  
+3. I don't know, maybe it's your life habits.  
+4. I have used an efficiency tool or a tomato working method that specifically helps people, but it has a poor effect.  
+5. I can't imagine, because I would be very insecure if I didn't have a cell phone on the day I went out.  
+6. I prefer to make friends in real life, because I can talk or eat and play together in reality. If you are a friend on the web, you may be limited to discussing things that are of common interest.
+
+> Interviewee 6:
+Not really;
+habitual behavior, due to daily check their information on the phone;
+time-consuming, people are more likely use social media to communicate with friends and family instead of real world;
+use the application to remind myself in setting period;
+sleep and travel.
+
 **Questionnaire Raw Data**
+
 https://docs.google.com/forms/d/17QEzWz4IvKj70liEtDdCs-ezepiGnZjkUMoPMUk9bgU/edit
 
 **Low fidelity prototype of our initial idea**
