@@ -10,3 +10,5 @@ Friends Two:
 He is in a mood today, so he opened the "I want to chat with people" function, and chose to represent their mood expression. This time, his mobile phone shell shows half the mood of the emoji and green lights.
 ![](https://github.com/deco3500-2018/Transformers/blob/master/WechatIMG631.jpeg?raw=true)
 ![](https://github.com/deco3500-2018/Transformers/blob/master/WechatIMG632.jpeg?raw=true)
+
+# Interaction Scheme
