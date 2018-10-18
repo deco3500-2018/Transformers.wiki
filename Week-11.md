@@ -1,3 +1,6 @@
+**Research:**
+http://judithamores.com/social-textiles/
+
 **Questionnaire:**
 
 The form of our design opportunity
