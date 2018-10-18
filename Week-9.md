@@ -1,4 +1,10 @@
-**Interview Question**
+# Research 
+1. interpersonal relationship: maintain the relationship and build new friendship online instead of the real world;
+2. habitual behaviour: daily behaviour and unconsciously check information on the phone;
+3. emotional design: social&mobile theory, enhance the user's positive communication and emotional experience;
+4. attachment style: depressed, shyness and other negative emotions.
+
+# Interview Question
 1. Do you ever addicted to the mobile? 
 2. What’s your own definition of mobile addiction?
 3. What causes the addictive cycle?
@@ -7,7 +13,7 @@
 
 [if interviewee talked about social media addiction, we can ask about additional question. For instance: what purpose for you to use social media?  if mentioned interpersonal relationship, you can ask: Do you prefer to build online friendship or in real world? if online,why?] 
 
-**Interview data:**
+# Interview Results
 > Interviewee 1:
 1. Yes, even now
 2. Spend most of time on mobile, no matter is on classes or in spare time
@@ -56,12 +62,8 @@ I prefer build the friendship in real world, online friendship is easier to make
 4. use the application to remind myself in setting period;
 5. sleep and travel.
 
-**Questionnaire Raw Data**
+# Questionnaire Raw Data
 
 https://docs.google.com/forms/d/17QEzWz4IvKj70liEtDdCs-ezepiGnZjkUMoPMUk9bgU/edit
 
-**Research Insights**
-1. interpersonal relationship: maintain the relationship and build new friendship online instead of the real world;
-2. habitual behaviour: daily behaviour and unconsciously check information on the phone;
-3. emotional design: social&mobile theory, enhance the user's positive communication and emotional experience;
-4. attachment style: depressed, shyness and other negative emotions.
+# Analysis of Interview and Questionnaire
