@@ -1,6 +1,6 @@
 Welcome to the Transformers wiki!
 
-## Process
+## Progress
 ### Week 9
 * General Research
 * Interview
