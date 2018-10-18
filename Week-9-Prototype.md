@@ -1,4 +1,4 @@
-**Low fidelity prototype of our initial idea**
+# Low fidelity prototype
 
 This idea is about to develop a system to track users’ time that spends on the social media to raise the awareness of users that they spend too much time on social media and need to make the change. 
 
