@@ -75,3 +75,14 @@ Users in the use of the process of constantly asking about functions and content
 > Observation:
 
 The user can use this prototype smoothly during the whole process, only when she saw the calendar page looks like confused. When she saw the reminder page that reminds people that spend too much time on apps, she said she doesn’t like the sentence and suggest me to change it to a positive tone. 
+
+> Interview 8:
+1.    The first impression of this prototype is useful, I am a huge fan of social media, and this in this prototype I can choose to lock some social media applications that I addict to.
+2.    It is easy to use I think, except the lock page because you did not add some instructions here to guide me to use this page, only some social media names and buttons make me feel confused. And I do not understand why you add a login function since if I download this into my phone, then this apps is just tracking my data, isn’t it?
+3.    Yes, I would download this on my phone, this application can help me to reduce the time on my phone, although this is like forcing me to do that, but I think this will work actually.
+4.    Friends can always with me, not only hang out but also study and do other things, I think the most important reason that makes people addicted to their phone is that they feel lonely and boring, make more friends and company each other can make our life happy and think less about social media.
+
+>Observation:
+
+The user can use the prototype smoothly, but when she saw the lock page, she looked like confused and tapped the button, but nothing appeared which makes her frustrated. Check and read the data seriously.
+
