@@ -6,6 +6,9 @@ Social textiles dynamically reflect you share interests with people nearby, whic
 ![](https://github.com/deco3500-2018/Transformers/blob/master/Screen%20Shot%202018-10-18%20at%2016.32.23.png?raw=true)
 ![](https://github.com/deco3500-2018/Transformers/blob/master/Screen%20Shot%202018-10-18%20at%2016.32.32.png?raw=true)
 
+TEI 2015 – Proceedings of the Ninth International Conference on Tangible, Embedded, and Embodied Interaction
+Kan, V., Fuji, K., Amores, J., Jin, C, Maes, P, Ishii, H. “Social Textiles: Social Affordances and Icebreaking Interactions Through Wearable Social Messaging”. 
+
 ## Emotional Design
 
 # Questionnaire:
