@@ -1,6 +1,8 @@
 # Futher Research:
 ## Social Textiles  
 http://judithamores.com/social-textiles/
+
+Social textiles dynamically reflect you share interests with people nearby, which provide a physical world community for the user to social and icebreaking interactions through wearable social messaging.
 ![](https://github.com/deco3500-2018/Transformers/blob/master/Screen%20Shot%202018-10-18%20at%2016.32.23.png?raw=true)
 ![](https://github.com/deco3500-2018/Transformers/blob/master/Screen%20Shot%202018-10-18%20at%2016.32.32.png?raw=true)
 
