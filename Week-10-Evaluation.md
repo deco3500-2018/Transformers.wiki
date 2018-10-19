@@ -66,4 +66,11 @@ The stage after entering the homepage is where the user consumes the most time, 
 
 Users in the use of the process of constantly asking about functions and content, but also very concerned about the entire use of the interface. Each stage and step was asked by the project organizer for a long time and the experience was very bad throughout the process.
 
+> Interview 7:
+1.    The purpose of this prototype is good, the functions of it are comprehensive, and I think the lock function will be useful for those who obsess with the mobile phone.
+2.    Most parts are easy for me to understand, but the calendar page makes me feel confused because you already have the functions that see the daily, weekly and monthly data and the analysis, I do not understand the existing of the calendar page, tap the date to see the daily data?
+3.    No, I like social media and check social media apps is like my daily routine, if I download this app, I think I will review my data, but once I lock one of the social media applications, I will feel so sad and tortured, why should I have an app to make me unhappy?
+4.    I know you guys want to help people reduce their time on social media, then do something that attractive but not force people to do something. In my respect, I chat with people on social media, make friends in real life (let me know some interesting people) will be attractive to me.
+
+> Observation:
 
