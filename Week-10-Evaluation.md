@@ -74,3 +74,4 @@ Users in the use of the process of constantly asking about functions and content
 
 > Observation:
 
+The user can use this prototype smoothly during the whole process, only when she saw the calendar page looks like confused. When she saw the reminder page that reminds people that spend too much time on apps, she said she doesn’t like the sentence and suggest me to change it to a positive tone. 
