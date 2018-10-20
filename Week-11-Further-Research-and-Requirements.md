@@ -21,11 +21,12 @@ Based on emotional design theory, this research was concluded that well-designed
   
 
 Reference:
-Wang, Chao-Ming, & Huang, Ching-Hua. (2014). EXPLORING RICH INTERACTIVE EXPERIENCE ON MOBILE EBOOKS BY EMOTIONAL DESIGN APPROACH. Bulletin of Japanese Society for the Science of Design, 60(5), 5_21-5_30.
+  
+[1] Wang, Chao-Ming, & Huang, Ching-Hua. (2014). EXPLORING RICH INTERACTIVE EXPERIENCE ON MOBILE EBOOKS BY EMOTIONAL DESIGN APPROACH. Bulletin of Japanese Society for the Science of Design, 60(5), 5_21-5_30.
 
-ID FMP: Cognitive Model of Emotions for Design. Revised from: http://julioterrany.blogspot.com/2009/04/id-fmp-cognitive-model-of-emotions-for.html
+[2] ID FMP: Cognitive Model of Emotions for Design. Revised from: http://julioterrany.blogspot.com/2009/04/id-fmp-cognitive-model-of-emotions-for.html
 
-Design for Emotion to Increase User Engagement. Revised from:https://www.toptal.com/designers/product-design/design-for-emotion-to-increase-user-engagement
+[3] Design for Emotion to Increase User Engagement. Revised from:https://www.toptal.com/designers/product-design/design-for-emotion-to-increase-user-engagement
 
 
 
