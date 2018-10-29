@@ -1,5 +1,5 @@
 # Scenario
-![](https://github.com/deco3500-2018/Transformers/blob/master/scenario.png?raw=true)Lan and Mickey are students of UQ, they study the same major. They study in the same classroom but never talk with each other.
+Lan and Mickey are students of UQ, they study the same major. They study in the same classroom but never talk with each other.
 
 One day after class, Lan and Mickey become the Facebook friends by the recommendation of the Facebook and start chatting on the Facebook Messenger. A few days later when they meet at the campus but still not talk to each other.
 
@@ -8,3 +8,4 @@ One day in building 78, a team is doing the test for their project. One team mem
 One day, when they in the same classroom, they found out the emoji displayed on each other’s phone case, had their first conversation in real life and realized that although they are friends on Facebook but never talk with each other in real life. 
 
 After that, they become good friends and share their life with each other. 
+![](https://github.com/deco3500-2018/Transformers/blob/master/images/scenario.png?raw=true)
