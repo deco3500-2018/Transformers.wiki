@@ -2,8 +2,8 @@
 Mobile devices have been widely used in recent years, and the popularity of smartphones has increased significantly. Initially, our teammates belong to the different domain, and then we voted for our project domain which is the mobile addiction since all teammates get empathy feeling about the obsessive use of mobile devices. The intent of this project is trying to evoke people’s self-awareness of mobile addiction, and also the purpose of our concept is reducing youngster spending too much time on social media. Accordingly, our team plan to build a system that tracking the usage time on users’ mobile devices and remind them of over addicted to the mobile.
 
 # Introducing the Team      
-![](https://github.com/deco3500-2018/Transformers/blob/master/introducing%20the%20team%201.png?raw=true)
-![](https://github.com/deco3500-2018/Transformers/blob/master/introducing%20the%20team2.png?raw=true)
+![](https://github.com/deco3500-2018/Transformers/blob/master/images/introducing%20the%20team%201.png?raw=true)
+![](https://github.com/deco3500-2018/Transformers/blob/master/images/introducing%20the%20team2.png?raw=true)
 
 # Domain/Problem Space 
 
@@ -49,8 +49,8 @@ Due to our target audience focus on teenagers, we create a sample scenario based
 
 # Plan of Work 
 In order to create milestone for teammates clearly understand our each phase of prototype and a clear division of labor. Therefore, we distribute tasks into different parts for teammates to comprehend each one’s goals. Finally, we will try the best to achieve our project for each step.
-![](https://github.com/deco3500-2018/Transformers/blob/master/plan%20of%20work%201.png?raw=true)
-![](https://github.com/deco3500-2018/Transformers/blob/master/plan%20of%20work2.png?raw=true)
+![](https://github.com/deco3500-2018/Transformers/blob/master/images/plan%20of%20work%201.png?raw=true)
+![](https://github.com/deco3500-2018/Transformers/blob/master/images/plan%20of%20work2.png?raw=true)
 The initial project idea and analysis should be started at Week 6 in the workshop session. In this phase, the team required to start writing the proposal for the proposed idea and the team contract. The team need to submit proposal and the team contract in the GitHub repository as the beginning of the project.
  
 In week 7, the team shall present the idea during the workshop session for about 5 minutes with a maximum of 5 slides as the presentation aid. Any idea improvement and critics will be recorded to enhance the idea of the project.
@@ -86,7 +86,7 @@ In the plan for this project, the assessment plan includes setting assessment cr
 ## Within the Team
 
 ## Strengths
-![](https://github.com/deco3500-2018/Transformers/blob/master/within%20in%20the%20team1.png?raw=true)
+![](https://github.com/deco3500-2018/Transformers/blob/master/images/within%20in%20the%20team1.png?raw=true)
 Our project team from different academic backgrounds and in the Domain research phase of the study direction and content are not the same, and such a team building is more conducive to the different members of the divergent thinking to solve problems. Because each person in-depth research field is different, simultaneously has the different background knowledge. When we choose to delve into the domain that is addicted to mobile phones, we can quickly brainstorm the form of brainstorming and propose different solutions and evaluation methods. Our project team from different academic backgrounds and in the Domain research phase of the study direction and content are not the same, and such a team building is more conducive to the different members of the divergent thinking to solve problems. Because each person in-depth research field is different, simultaneously has the different background knowledge. When we choose to delve into the domain that is addicted to mobile phones, we can quickly brainstorm the form of brainstorming and propose different solutions and evaluation methods. Besides, our group has fully explored the concept of the project, and the direction of exploration, the preparation of the project is more sufficient to avoid the occurrence of information asymmetry between the group members. So each team member can maintain a consistent understanding of the content of the project. We also have a reasonable division of labour based on the strengths of our team members and use Instant Messaging tools to create an agile working environment that allows us to communicate at all times.
 
 
@@ -96,7 +96,7 @@ Also because of the different backgrounds and the native language used, the team
 
 
 ## Within the Project
-![](https://github.com/deco3500-2018/Transformers/blob/master/within%20in%20the%20team2.png?raw=true)
+![](https://github.com/deco3500-2018/Transformers/blob/master/images/within%20in%20the%20team2.png?raw=true)
 ## Strengths
 This project is mainly related to the problem of mobile addiction and social media addiction, so the advantage lies in the applicability and flexibility of the project, and is a common phenomenon in modern society. The social phenomenon of digital production addiction has already occurred and lasted for a long time, so there are a lot of completed research results and data analysis available for us to access and reference. Moreover, based on this, we can put forward more effective solutions or improve the existing solutions to make these solutions more adaptable to people's new usage habits. Besides, our target group is the youngster, this part of the target user base is large, and the user groups are widely distributed, and they are the primary source of social phenomena. A powerful user base can help us conduct a field survey of the project, and the results of the survey data analysis (such as quantitative quantification) are more accurate.
 
