@@ -2,7 +2,9 @@
 
 ![](https://github.com/deco3500-2018/Transformers/blob/master/images/phone%20case.png?raw=true)
 
-As we talked with Lorna and researched before, social textile as an inspiration for us to develop an design opportunity named "familiar stranger". Our purpose is bringing people to build new relationship and maintain their friendship in the real world instead of over-relying on social media application. Many people that they meet same people every day in a same place like in the school, bus station but they never talked with each other or they lack of opportunity to chat with others. Our concept is provide an chance for them to communicate with those people and enable them not addicted to the social media. 
+As we talked with Lorna and researched before, social textile as an inspiration for us to develop an design opportunity named "familiar stranger". Our purpose is bringing people to build a new relationship and maintain their friendship in the real world instead of over-relying on social media application. Many people that they meet same people every day in the same place like in the school, the bus station but they never talked with each other or they lack the opportunity to chat with others. Our concept provides a chance for them to communicate with those people and enable them not addicted to social media. 
+
+In order to make our concept more attractive to inhabitants, our team member did a questionnaire to ascertain the form of our design, which is phone case. Hence, we linked our idea with the phone case that showed the above pictures. Candidates who have the same phone case they could adjust their current status with emoji such as happy to talk, sad today, really do not want to talk to anyone and etc, which they change the status and people could see their current status to choose whether or not chat with someone.
 
 # Scenario
 Lan and Mickey are students of UQ, they study the same major. They study in the same classroom but never talk with each other.
