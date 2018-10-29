@@ -29,7 +29,7 @@ Reference:
 
 # Stand-up
 
-In this week’s stand-up, we introduced our new concept to Lorna, which is a device that wearable that can display users’ emotion and help people make friends in real life. We also asked her which one is better. Some feedbacks and suggestions were received from Lorna. For the new concept, the feedbacks are the following:
+In this week’s stand-up, we introduced our new concept to Lorna, which is a device that wearable which can display users’ emotion and promote people talk to each other and make friends in real life. We also asked her which one is better. Some feedbacks and suggestions were received from Lorna. For the new concept, the feedbacks are the following:
 
 **The benefit:**
 * The idea is interesting which can help people make friends in real life.
