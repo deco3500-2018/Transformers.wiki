@@ -1,3 +1,9 @@
+# Description
+
+![](https://github.com/deco3500-2018/Transformers/blob/master/images/phone%20case.png?raw=true)
+
+As we talked with Lorna and researched before, social textile as an inspiration for us to develop an design opportunity named "familiar stranger". Our purpose is bringing people to build new relationship and maintain their friendship in the real world instead of over-relying on social media application. Many people that they meet same people every day in a same place like in the school, bus station but they never talked with each other or they lack of opportunity to chat with others. Our concept is provide an chance for them to communicate with those people and enable them not addicted to the social media. 
+
 # Scenario
 Lan and Mickey are students of UQ, they study the same major. They study in the same classroom but never talk with each other.
 
