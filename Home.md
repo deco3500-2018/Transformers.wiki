@@ -6,6 +6,7 @@ Welcome to the Transformers wiki!
 * Interview
 * Online Survey
 * Low-fidelity prototype (Adobe XD)
+* Stand-up
 
 ### Week 10
 * Test Low-fidelity prototype
@@ -18,6 +19,7 @@ Welcome to the Transformers wiki!
 * Requirements
 * Revise the concept 
 * Sketch scenario of use
+* Stand-up
 
 ### Week 12
 * Development
