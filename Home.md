@@ -22,3 +22,6 @@ Welcome to the Transformers wiki!
 ### Week 12
 * Development
 * User testing
+
+# Poster
+![](https://github.com/deco3500-2018/Transformers/blob/master/poster.jpg?raw=true)
