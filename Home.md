@@ -2,9 +2,7 @@ Welcome to the Transformers wiki!
 
 ## Progress
 ### Week 9
-* General Re
-***
-search
+* General Research
 * Interview
 * Online Survey
 * Low-fidelity prototype (Adobe XD)
