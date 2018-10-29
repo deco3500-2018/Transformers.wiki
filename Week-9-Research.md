@@ -85,3 +85,17 @@ I prefer building friendship in the real world, online friendship is easier to m
 5. sleep and travel.
 
 # Stand-up
+In this week’s stand-up, we introduced our concept, which is to develop a wearable device that can connect to an application to reduce the time that youngster speed on their mobile phone. 
+According to the conversation, there are feedbacks that we got contains the benefits and drawbacks of this device:
+
+The benefit:
+* Can reduce the time that spends on their mobile phone to some extent.
+* Vibration is a good way to remind people.
+
+The disadvantage:
+* Similar to some existing applications.
+* This device more like “force” user to do but not themselves willing to do.
+
+Suggestion:
+
+Do not focus on developing an application and “force” user to lock the phone but try some other directions. For example, provide those youngsters who addict to their phone an attractive chance to take part in some activities or make friends in real life.
