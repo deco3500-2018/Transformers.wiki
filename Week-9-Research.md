@@ -83,3 +83,5 @@ I prefer building friendship in the real world, online friendship is easier to m
 3. time-consuming, people are more likely use social media to communicate with friends and family instead of the real world;
 4. use the application to remind me in setting period;
 5. sleep and travel.
+
+# Stand-up
