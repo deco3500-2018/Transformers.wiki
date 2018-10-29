@@ -1,7 +1,7 @@
 # Research 
 1. Interpersonal relationship: maintain the relationship and build new friendship online instead of the real world. Interpersonal relationships and online social support be positively associated with Facebook addiction. According to the results shown that online and offline interpersonal relationships, personality traits are the predictor of Facebook addiction, followed by online social support involves offering guidance, advice or feedback; 
 2. Habitual behaviour: daily behaviour and unconsciously check information on the phone. Due to the fact that young people and females may be more at risk of smartphone addiction, particularly adolescent are prone to compulsive phone usage; 
-3. Attachment style: depressed, shyness and other negative emotions;
+3. Attachment style and personal characteristics: insecure, anxious, depressed, shyness, extraverted and other negative emotions. extraverted individuals may be more likely to use social media, but they also comfortable with people in person as well; insecure attachment styles may mediate the effects of neuroticism on social media addiction;
 4. Negative emotions: emotional difficulties such as depression, anxiety and stress lead to mobile addiction. The introverted or disabled person through obsessed with mobile devices to alleviate negative emotions because they are afraid of communicating with others, which build a virtual relationship on the surface to release their negative feelings. 
 
 ## Reference:
@@ -11,6 +11,7 @@ Gao, T., Li, J., Zhang, H., Gao, J., Kong, Y., Hu, Y., & Mei, S. (2018). The inf
 
 Barnes, S. J., Pressey, A. D., & Scornavacca, E. (2019). Mobile ubiquity: Understanding the relationship between cognitive absorption, smartphone addiction and social network services. Computers in Human Behavior, 90, 246–258. Retrieved from https://doi.org/10.1016/j.chb.2018.09.013
 
+Blackwell, D., Leaman, C., Tramposch, R., Osborne, C., & Liss, M. (2017). Extraversion, neuroticism, attachment style and fear of missing out as predictors of social media use and addiction. Personality and Individual Differences, 116, 69–72. https://doi.org/10.1016/j.paid.2017.04.039
 
 # Interview Question
 1. Do you ever addict to the mobile? 
