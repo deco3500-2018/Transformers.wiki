@@ -1,7 +1,16 @@
 # Research 
-1. interpersonal relationship: maintain the relationship and build new friendship online instead of the real world;
-2. habitual behaviour: daily behaviour and unconsciously check information on the phone;
-3. attachment style: depressed, shyness and other negative emotions.
+1. Interpersonal relationship: maintain the relationship and build new friendship online instead of the real world. Interpersonal relationships and online social support be positively associated with Facebook addiction. According to the results shown that online and offline interpersonal relationships, personality traits are the predictor of Facebook addiction, followed by online social support involves offering guidance, advice or feedback; 
+2. Habitual behaviour: daily behaviour and unconsciously check information on the phone. Due to the fact that young people and females may be more at risk of smartphone addiction, particularly adolescent are prone to compulsive phone usage; 
+3. Attachment style: depressed, shyness and other negative emotions;
+4. Negative emotions: emotional difficulties such as depression, anxiety and stress lead to mobile addiction. The introverted or disabled person through obsessed with mobile devices to alleviate negative emotions because they are afraid of communicating with others, which build a virtual relationship on the surface to release their negative feelings. 
+
+Reference:
+Tang, J.-H., Chen, M.-C., Yang, C.-Y., Chung, T.-Y., & Lee, Y.-A. (2016). Personality traits, interpersonal relationships, online social support, and Facebook addiction. Telematics and Informatics, 33(1), 102–108. Retrieved from https://doi.org/10.1016/j.tele.2015.06.003
+
+Gao, T., Li, J., Zhang, H., Gao, J., Kong, Y., Hu, Y., & Mei, S. (2018). The influence of alexithymia on mobile phone addiction: The role of depression, anxiety and stress. Journal of Affective Disorders, 225, 761–766. Retrieved from https://doi.org/10.1016/j.jad.2017.08.020
+
+Barnes, S. J., Pressey, A. D., & Scornavacca, E. (2019). Mobile ubiquity: Understanding the relationship between cognitive absorption, smartphone addiction and social network services. Computers in Human Behavior, 90, 246–258. Retrieved from https://doi.org/10.1016/j.chb.2018.09.013
+
 
 # Interview Question
 1. Do you ever addict to the mobile? 
@@ -70,6 +79,6 @@ I prefer building friendship in the real world, online friendship is easier to m
 > Interviewee 6:
 1. Not really;
 2. habitual behaviour, due to daily check their information on the phone;
-3. time-consuming, people are more likely use social media to communicate with friends and family instead of real world;
+3. time-consuming, people are more likely use social media to communicate with friends and family instead of the real world;
 4. use the application to remind me in setting period;
 5. sleep and travel.
