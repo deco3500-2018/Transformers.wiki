@@ -4,8 +4,11 @@
 3. Do you want to use this system in the future? if not, give your detailed feedback.
 4. any suggestion for ideas to decrease time on the mobile phone?
 
-# Analysis of Low-fidelity prototype evaluation
-* Majority of users proposed that  
+# Analysis of Low-fidelity prototype
+* Majority of users proposed that the concept is normal because there have many existing applications that they already used but still not solve their addictive behaviour;
+* They are not expected to block social media through our system;
+* The compulsive behavior cannot attract them to use in the future;
+* Several candidates look forward to the system or our idea could have a physical way to solve mobile addiction.
 
 
 # Interview and Observation Results
