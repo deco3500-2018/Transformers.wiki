@@ -13,6 +13,19 @@
 
 [if interviewee talked about social media addiction, we can ask about the additional question. For instance: what purpose for you to use social media?  if mentioned interpersonal relationship, you can ask: Do you prefer to build the online friendship or in the real world? if online, why?] 
 
+# Analysis of Interview and Questionnaire
+* The target audience that addicted to the smartphone mainly is teenagers; 
+* People addicted to the mobile devices due to social media addiction, addictive cycle and habitual behaviour;
+* People are accustomed to checking daily information at night in their free time;
+* YouTube and Twitter, Instagram is people mainly why addicted to social media;
+* Even friends accompany people still addicted to the mobile phone for entertainment and maintain, building the online relationship;
+* Majority of inhabitants tried to use manage applications to control themselves spend too much time on mobile.
+
+
+# Questionnaire Raw Data
+
+https://docs.google.com/forms/d/17QEzWz4IvKj70liEtDdCs-ezepiGnZjkUMoPMUk9bgU/edit
+
 # Interview Results
 > Interviewee 1:
 1. Yes, even now
@@ -61,15 +74,3 @@ I prefer building friendship in the real world, online friendship is easier to m
 3. time-consuming, people are more likely use social media to communicate with friends and family instead of real world;
 4. use the application to remind me in setting period;
 5. sleep and travel.
-
-# Questionnaire Raw Data
-
-https://docs.google.com/forms/d/17QEzWz4IvKj70liEtDdCs-ezepiGnZjkUMoPMUk9bgU/edit
-
-# Analysis of Interview and Questionnaire
-* The target audience that addicted to the smartphone mainly is teenagers; 
-* People addicted to the mobile devices due to social media addiction, addictive cycle and habitual behaviour;
-* People are accustomed to checking daily information at night in their free time;
-* YouTube and Twitter, Instagram is people mainly why addicted to social media;
-* Even friends accompany people still addicted to the mobile phone for entertainment and maintain, building the online relationship;
-* Majority of inhabitants tried to use manage applications to control themselves spend too much time on mobile;
