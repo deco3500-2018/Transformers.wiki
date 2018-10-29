@@ -1,4 +1,6 @@
 # Further Research:
+Since last time when we talked with tutors, they both suggested us to change our direction, do not too focus on developing an application to lock the phone, but attract people talk and make friends in real life.
+Therefore, we did some research in this direction.
 ## Social Textiles  
 Social textiles dynamically reflect you share interests with people nearby, which provide a physical world community for the user to social and icebreaking interactions through wearable social messaging. Using demonstration of letters in the clothes to show their status and be encouraging chat with people.
 ![](https://github.com/deco3500-2018/Transformers/blob/master/images/Screen%20Shot%202018-10-18%20at%2016.32.23.png?raw=true)
