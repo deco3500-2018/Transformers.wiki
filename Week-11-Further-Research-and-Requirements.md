@@ -1,19 +1,3 @@
-# Stand-up
-
-In this week’s stand-up, we introduced our new concept to Lorna, which is a device that wearable that can display users’ emotion and help people make friends in real life. We also asked her which one is better. Some feedbacks and suggestions were received from Lorna. For the new concept, the feedbacks are the following:
-
-**The benefit:**
-* The idea is interesting which can help people make friends in real life.
-* The problem that people who meet every day in the same place do not talk to each other is a phenomenon that interesting.
-
-**The drawbacks:**
-
-Since the time limitation, we did not decide the format of the device and how the user can choose their emotion, the concept is not complete.
-
-**Suggestion:**
-
-Both two of our concepts are interesting, choose the one that we prefer to develop. For the new idea, should do more research to know what kind of format of the device people prefer and how to display the emotion of the user, by the light or other elements, or combine them together?  Other factors like privacy should be considered as well.
-
 # Further Research:
 ## Social Textiles  
 Social textiles dynamically reflect you share interests with people nearby, which provide a physical world community for the user to social and icebreaking interactions through wearable social messaging. Using demonstration of letters in the clothes to show their status and be encouraging chat with people.
@@ -41,8 +25,24 @@ Reference:
 [3] Design for Emotion to Increase User Engagement. Revised from:https://www.toptal.com/designers/product-design/design-for-emotion-to-increase-user-engagement
 
 
+# Stand-up
+
+In this week’s stand-up, we introduced our new concept to Lorna, which is a device that wearable that can display users’ emotion and help people make friends in real life. We also asked her which one is better. Some feedbacks and suggestions were received from Lorna. For the new concept, the feedbacks are the following:
+
+**The benefit:**
+* The idea is interesting which can help people make friends in real life.
+* The problem that people who meet every day in the same place do not talk to each other is a phenomenon that interesting.
+
+**The drawbacks:**
+
+Since the time limitation, we did not decide the format of the device and how the user can choose their emotion, the concept is not complete.
+
+**Suggestion:**
+
+Both two of our concepts are interesting, choose the one that we prefer to develop. For the new idea, should do more research to know what kind of format of the device people prefer and how to display the emotion of the user, by the light or other elements, or combine them together?  Other factors like privacy should be considered as well.
 
 # Questionnaire:
+According to the feedback we acquired from tutor, we created an online survey for user choose the format of the device that they prefer.
 
 https://docs.google.com/forms/d/e/1FAIpQLSfS5-hYqTIO_YA8Up3U0pAssdgXMdhxzUuLfThZcx813pvBkA/viewform?usp=sf_link
 
