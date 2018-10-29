@@ -1,8 +1,7 @@
 # Research 
 1. interpersonal relationship: maintain the relationship and build new friendship online instead of the real world;
 2. habitual behaviour: daily behaviour and unconsciously check information on the phone;
-3. emotional design: social&mobile theory, enhance the user's positive communication and emotional experience;
-4. attachment style: depressed, shyness and other negative emotions.
+3. attachment style: depressed, shyness and other negative emotions.
 
 # Interview Question
 1. Do you ever addict to the mobile? 
