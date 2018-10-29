@@ -4,7 +4,7 @@
 3. Attachment style: depressed, shyness and other negative emotions;
 4. Negative emotions: emotional difficulties such as depression, anxiety and stress lead to mobile addiction. The introverted or disabled person through obsessed with mobile devices to alleviate negative emotions because they are afraid of communicating with others, which build a virtual relationship on the surface to release their negative feelings. 
 
-Reference:
+## Reference:
 Tang, J.-H., Chen, M.-C., Yang, C.-Y., Chung, T.-Y., & Lee, Y.-A. (2016). Personality traits, interpersonal relationships, online social support, and Facebook addiction. Telematics and Informatics, 33(1), 102–108. Retrieved from https://doi.org/10.1016/j.tele.2015.06.003
 
 Gao, T., Li, J., Zhang, H., Gao, J., Kong, Y., Hu, Y., & Mei, S. (2018). The influence of alexithymia on mobile phone addiction: The role of depression, anxiety and stress. Journal of Affective Disorders, 225, 761–766. Retrieved from https://doi.org/10.1016/j.jad.2017.08.020
