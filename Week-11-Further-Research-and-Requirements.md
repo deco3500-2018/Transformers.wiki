@@ -1,13 +1,13 @@
-# Futher Research:
+# Further Research:
 ## Social Textiles  
-http://judithamores.com/social-textiles/
-
-Social textiles dynamically reflect you share interests with people nearby, which provide a physical world community for the user to social and icebreaking interactions through wearable social messaging.
+Social textiles dynamically reflect you share interests with people nearby, which provide a physical world community for the user to social and icebreaking interactions through wearable social messaging. Using demonstration of letters in the clothes to show their status and be encouraging chat with people.
 ![](https://github.com/deco3500-2018/Transformers/blob/master/images/Screen%20Shot%202018-10-18%20at%2016.32.23.png?raw=true)
 ![](https://github.com/deco3500-2018/Transformers/blob/master/images/Screen%20Shot%202018-10-18%20at%2016.32.32.png?raw=true)
 
+Reference:
 TEI 2015 – Proceedings of the Ninth International Conference on Tangible, Embedded, and Embodied Interaction
 Kan, V., Fuji, K., Amores, J., Jin, C, Maes, P, Ishii, H. “Social Textiles: Social Affordances and Icebreaking Interactions Through Wearable Social Messaging”. 
+http://judithamores.com/social-textiles/
 
 ## Emotional Design
 Based on emotional design theory, this research was concluded that well-designed materials could induce positive emotions and promote understanding, while round-shaped shapes could be used alone or with warm colours to trigger positive emotions. Through this study, it is possible to verify whether the aesthetic appeal design of multimedia learning materials can induce positive emotions among learners, and whether people's positive emotions affect cognitive outcomes (such as experienced cognitive load and learning outcomes) and emotional outcomes (such as motivation, user satisfaction, perceived task difficulty, and perception of academic performance). Future research may consider the use of emotional design elements to test and evaluate learners from different cultural backgrounds and genders to trigger specific emotions. This research will help us to present in this paper and study provide essential practical and theoretical reference value for our project research. It is worth mentioning that the study also examined whether design elements, such as colour and shape, would cause positive emotions among learners, and how they affected cognitive and emotional outcomes. In the design opportunities associated with social media addiction, we can choose the appropriate concept presentation method based on the practical design principles in this study. Based on the methods in the study, we can consider using warm colours to trigger positive emotions and to adjust the emotional outcomes of the target population and improve life satisfaction.
