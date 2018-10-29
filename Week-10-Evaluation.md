@@ -4,6 +4,10 @@
 3. Do you want to use this system in the future? if not, give your detailed feedback.
 4. any suggestion for ideas to decrease time on the mobile phone?
 
+# Analysis of Low-fidelity prototype evaluation
+* Majority of users proposed that  
+
+
 # Interview and Observation Results
 > Interview 1:
 1. The concept is similar to other existing applications which control the time and choose to turn off the selective applications. However, track usage to different category is an unique idea.
