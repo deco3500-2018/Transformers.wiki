@@ -1,4 +1,12 @@
 Welcome to the Transformers wiki!
+# Summary
+## What is the problem space? 
+The popularity of mobile devices has been considered an international phenomenon. Although the mobile phone is convenient for residents, its negative impact seems to be more obvious. Due to our domain is mobile addiction, our purpose is to prevent people obsessed with the smartphone and decrease their time usage on mobile devices as possible. In order to narrow the scope, our team members did research, questionnaire and interview. From that, we comprehend that people are more likely to spend unexpected time on social media than other categories of applications. Hence, we choose social media addiction is our main problem space.
+
+## What you aim to achieve and how?
+Our Purpose is to tackle the issue that people addicted to social media, our design enables them to build and maintain their relationship in the real world instead of social media. We contribute to the theme named "familiar stranger", which is people may confronted with same strangers in same place, same timing every day, but they always don't talk with each other. Social media will send their suggestion for their friend list, they may chat with each other in the social media but still do not communicate in the real world. Our aim is provide a platform to encourage them to have a try and make real friendship in the real world. 
+
+We look forward to building a system to link a physical device with the demonstration for two people to display their status and they could witness other people's change through the physical way such as rings, water bottle or something else. In order to achieve our idea, we will make more effort on further research aspects.
 
 ## Progress Ducumentation
 ### Week 9
