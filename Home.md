@@ -6,7 +6,7 @@ Welcome to the Transformers wiki!
 * [Interview](https://github.com/deco3500-2018/Transformers/wiki/Week-9-Research)
 * [Online Survey](https://github.com/deco3500-2018/Transformers/wiki/Week-9-Research)
 * [Low-fidelity prototype (Adobe XD)](https://github.com/deco3500-2018/Transformers/wiki/Week-9-Prototype-(Adobe-XD))
-* [Stand-up]
+* [Stand-up](https://github.com/deco3500-2018/Transformers/wiki/Week-9-Research)
 
 ### Week 10
 * [Test Low-fidelity prototype](https://github.com/deco3500-2018/Transformers/wiki/Week-10-Evaluation)
@@ -14,12 +14,12 @@ Welcome to the Transformers wiki!
 * [Feedback from test](https://github.com/deco3500-2018/Transformers/wiki/Week-10-Evaluation)
 
 ### Week 11
-* [General Research](https://github.com/deco3500-2018/Transformers/wiki/Week-11-Further-Research-and-Requirements)
+* [Further Research](https://github.com/deco3500-2018/Transformers/wiki/Week-11-Further-Research-and-Requirements)
 * [Online survey](https://github.com/deco3500-2018/Transformers/wiki/Week-11-Further-Research-and-Requirements)
 * [Requirements](https://github.com/deco3500-2018/Transformers/wiki/Week-11-Further-Research-and-Requirements)
 * [Revise the concept](https://github.com/deco3500-2018/Transformers/wiki/Week-11-Revised-Version-of-Design) 
 * [Revise concept map](https://github.com/deco3500-2018/Transformers/wiki/week-11-Revised-Version-of-Concept-Map)
-* [Stand-up]
+* [Stand-up](https://github.com/deco3500-2018/Transformers/wiki/Week-11-Further-Research-and-Requirements)
 
 ### Week 12
 * [Development-Project description](https://github.com/deco3500-2018/Transformers/wiki/week-12-Project-Description)
