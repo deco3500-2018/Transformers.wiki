@@ -1,6 +1,6 @@
 Welcome to the Transformers wiki!
 
-## Progress
+## Progress Ducumentation
 ### Week 9
 * [General Research](https://github.com/deco3500-2018/Transformers/wiki/Week-9-Research)
 * [Interview](https://github.com/deco3500-2018/Transformers/wiki/Week-9-Research)
