@@ -17,18 +17,18 @@ We look forward to building a system to link a physical device with the demonstr
 ### Summary
 Our design process could be divided into three phases:
 
-* **Phase 1:**
-Study and Research the domain (mobile addiction)
+* **Phase 1: Study and Research the domain (mobile addiction)**
+
 
 We chose mobile addiction as our domain since mobile addiction is a universal phenomenon and people of our age more likely to addict to mobile phones. We did the research and found out that the personal characteristics, attachment style is related to mobile addiction. Moreover, we interviewed some young people and asked them to help us finish the online survey. According to the data that we obtained, the weak self-control is the main factor that young people addicted to the mobile phone. Based on this, we came up with a concept which is developing a system to track the time user spends on their phone and user can choose to lock their phone if they want.
 
-* **Phase 2:**
-Come up with our first concept and develop a low-fidelity prototype by Adobe XD
+* **Phase 2: Come up with our first concept and develop a low-fidelity prototype by Adobe XD**
 
-From the questionnaire and interview that we gathered, we comprehend that the target audience of our design opportunity mainly is teenagers. Also, social media is a predictor that why people have a addictive cycle to mobile phone. Almost every candidates proposed that they don’t not expected to spend too much time on social media. Thus, we come up a time-managing application to track time usage on the phone and voluntary block information from social media.
 
-* **Phase 3:**
-Change our concept to a new concept, implement by RFduino.
+From the questionnaire and interview that we gathered, we comprehend that the target audience of our design opportunity mainly is teenagers. Also, social media is a predictor that why people have an addictive cycle to the mobile phone. Almost every candidate proposed that they don’t expect to spend too much time on social media. Thus, we come up a time-managing application to track time usage on the phone and voluntary block information from social media.
+
+* **Phase 3: Change our concept to a new concept, implement by RFduino.**
+
 
 ### Week 9
 * [General Research](https://github.com/deco3500-2018/Transformers/wiki/Week-9-Research)
