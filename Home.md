@@ -5,7 +5,7 @@ Welcome to the Transformers wiki!
 * [General Research](https://github.com/deco3500-2018/Transformers/wiki/Week-9-Research)
 * Interview
 * Online Survey
-* Low-fidelity prototype (Adobe XD)
+* [Low-fidelity prototype (Adobe XD)](https://github.com/deco3500-2018/Transformers/wiki/Week-9-Prototype-(Adobe-XD))
 * Stand-up
 
 ### Week 10
