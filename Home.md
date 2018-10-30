@@ -51,10 +51,10 @@ Come up with our first concept and develop a low-fidelity prototype by Adobe XD
 * [Showcase](https://github.com/deco3500-2018/Transformers/wiki/week-13-Showcase)
 * [Future improvement](https://github.com/deco3500-2018/Transformers/wiki/week-13-Showcase)
 
-# Poster
+# Promotional Material - Conference Poster
 ![](https://github.com/deco3500-2018/Transformers/blob/master/poster.jpg?raw=true)
 
-# Brochure
+# Promotional Material - Brochure
 ![](https://github.com/deco3500-2018/Transformers/blob/master/brochure-page1.jpg?raw=true)
 ![](https://github.com/deco3500-2018/Transformers/blob/master/brochure-page2.jpg?raw=true)
 
