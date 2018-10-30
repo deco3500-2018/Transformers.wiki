@@ -13,6 +13,8 @@ In our previous design, we originally expected to use Facebook to adjust the cur
 
 Since in this step it is just a prototype, we didn't spend too much time on the design of the phone case may not attract users. In the future, we will focus on the graphic design of mobile phones to cater to and attract more users.
 
+![](https://github.com/deco3500-2018/Transformers/blob/master/images/WechatIMG4456.jpeg?raw=true)
 ![](https://github.com/deco3500-2018/Transformers/blob/master/images/IMG_6674.JPG?raw=true)
+![](https://github.com/deco3500-2018/Transformers/blob/master/images/WechatIMG4457.jpeg?raw=true)
 
 # The Future Direction:
