@@ -2,7 +2,7 @@ Welcome to the Transformers wiki!
 
 ## Progress
 ### Week 9
-* General Research
+* [General Research](https://github.com/deco3500-2018/Transformers/wiki/Week-9-Research)
 * Interview
 * Online Survey
 * Low-fidelity prototype (Adobe XD)
