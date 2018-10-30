@@ -34,6 +34,10 @@ observe whether user can finish the task smoothly, focus on the facial expressio
 3. Yes, I would like to have a display that shows my mood so that I don't want to talk to people around me or feel sad.
 4. More want to see the mobile phone application you built, it is more interesting if the color of the phone case can be selected in the application.
 
+> Observation
+
+The user can use the prototype smoothly, and she can change the two different modes. But her facial expression looks like a little embarrassing when our team member start talking to her (after they both set the “green light”). 
+
 > Interviewee 2
 1. Not confused, this prototype is easy to use, just press the button and change the mode.
 2. I have no idea actually, this idea is interesting, but it is still a little bit awkward that two people do not know each other to talk in my perspective.
@@ -46,9 +50,6 @@ observe whether user can finish the task smoothly, focus on the facial expressio
 3. Yes! If I see someone using such a smart phone case, I will feel cool and will go up to talk to him.
 4. The color of the light can be more, or there are other ways to replace the display of the light. The lights are sometimes glaring.
 
-> Observation
-
-The user can use the prototype smoothly, and she can change the two different modes. But her facial expression looks like a little embarrassing when our team member start talking to her (after they both set the “green light”). 
 
 > Interview 5
 1. Not really actually. Before user testing, you provide a detailed introduction of your concept. On the other hand, I could clearly comprehend your purpose via poster and brochure.
