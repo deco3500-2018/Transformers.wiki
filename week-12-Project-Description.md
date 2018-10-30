@@ -50,13 +50,27 @@ Next, we set up three pinmode for pressing in two file. Like:
   `pinMode(blue_led, OUTPUT);`
 
 ## Red Light
+Once the user turns on the phone case, they can choose the colour to represent their mood. 
+
+Only two people close enough (within the distance we set in our codes), the light will be bright.
+
+This is the "red light" which means the owner of this phone case is angry or not in a good mood.
+
+The user can change the colour by press the button which on the left side below the light.
+
 ![](https://github.com/deco3500-2018/Transformers/blob/master/images/red.jpeg?raw=true)
 
 ## Green Light
+This is the "green light" which means the owner of this phone case is happy or in a good mood, and anyone could come over and have a sweet talk.
+
 ![](https://github.com/deco3500-2018/Transformers/blob/master/images/green.jpeg?raw=true)
 
 ## Blue Light
+This is the "blue light" which means the owner of this phone case is sad now, and please do not come over and leave he/she alone.
+
 ![](https://github.com/deco3500-2018/Transformers/blob/master/images/blue.jpeg?raw=true)
 
 ## Screen
+This is the screen that we have intended to display the emojis that user choose. Due to the time limitation, we did not achieve our goal, but we will research and try to implement this function in the future.
+
 ![](https://github.com/deco3500-2018/Transformers/blob/master/images/WechatIMG800.jpeg?raw=true)
