@@ -18,3 +18,7 @@ Since in this step it is just a prototype, we didn't spend too much time on the 
 ![](https://github.com/deco3500-2018/Transformers/blob/master/images/WechatIMG4457.jpeg?raw=true)
 
 # The Future Direction:
+* Implement the function that the screen can display the emoji that user choose.
+* Implement the function that the phone case can connect with the Facebook, only the user close to who are their Facebook Friends and in their "people you may know" list the screen will display the emoji they choose.
+* Reduce the thickness of the phone case to let the phone case more portable.
+* Design the phone case make it good-looking to attract people to use.
