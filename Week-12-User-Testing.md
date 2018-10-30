@@ -50,11 +50,11 @@ observe whether user can finish the task smoothly, focus on the facial expressio
 
 The user can use the prototype smoothly, and she can change the two different modes. But her facial expression looks like a little embarrassing when our team member start talking to her (after they both set the “green light”). 
 
-`Interview 5`
+> Interview 5
 1. Not really actually. Before user testing, you provide a detailed introduction of your concept. On the other hand, I could clearly comprehend your purpose via poster and brochure.
 2. From functional aspects, the prototype achieves it. However, the aesthetics the prototype need more focus on the design of the phone case.
 3. Absolutely, I like your idea and I want to have a try if the prototype produced and the design of phone case could be more attractive.
 4. As I mentioned before, the design of the prototype could be better and more attractive for users to use in the future.
 
-`Observation:`
+> Observation:
 The user is satisfied with prototype and inquiry more things on the production of the phone case and how to link this device with Facebook.
