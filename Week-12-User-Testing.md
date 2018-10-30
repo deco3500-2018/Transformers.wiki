@@ -44,11 +44,20 @@ The user can use the prototype smoothly, and she can change the two different mo
 3. It can contribute to some extent, but I think it still depends on the personal characteristics, shy people may be still too shy to talk, they may set the “red light”.
 4. I think you can add more colours, and people will not be satisfied with happy and mad, other emotions like blue, grey should be added to present different mood.
 
+> Observation
+
+After the introduction, the user can quickly understand the intent of the prototype. When he left the prototype with a certain distance, he knew that the light on the prototype could be restarted after entering the tester again.
+
 > Interviewee 3
 1. Can I just choose to display the emoticon package? I don't really like to keep lighting up.
 2. Completely reached. It is a good understanding of the function of this phone case.
 3. Yes! If I see someone using such a smart phone case, I will feel cool and will go up to talk to him.
 4. The color of the light can be more, or there are other ways to replace the display of the light. The lights are sometimes glaring.
+
+> Observation
+
+The user can participate in the test with the companion, and the two can smoothly adjust the light within the distance. At the same time, you can choose different expressions according to your own interests.
+
 
 > Interviewee 4
 
