@@ -48,6 +48,7 @@ Welcome to the Transformers wiki!
 * Coding of the prototype
 * Physical design of the prototype
 * Poster & brochure
+* documentation
 
 **Yue Feng**
 * Questionnaire & Interview
@@ -56,6 +57,7 @@ Welcome to the Transformers wiki!
 * Stand-up
 * Coding of the prototype 
 * Phone case diagram
+* documentation
 
 **Shiqi Zheng**
 * Questionnaire & Interview
@@ -64,6 +66,7 @@ Welcome to the Transformers wiki!
 * Coding of the prototype
 * Scenario
 * Showcase and future directions
+* documentation
 
 **Muhammad Afiq Ainuddin Mohd Khashim**
 
