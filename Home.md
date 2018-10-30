@@ -65,6 +65,6 @@ Welcome to the Transformers wiki!
 * Scenario
 * Showcase and future directions
 
-**Muhammad Afiq Ainuddin Mohd Khashim **
+**Muhammad Afiq Ainuddin Mohd Khashim**
 
 Nothing
