@@ -4,7 +4,8 @@
 3. Attachment style and personal characteristics: insecure, anxious, depressed, shyness, extraverted and other negative emotions. extraverted individuals may be more likely to use social media, but they also comfortable with people in person as well; insecure attachment styles may mediate the effects of neuroticism on social media addiction;
 4. Negative emotions: emotional difficulties such as depression, anxiety and stress lead to mobile addiction. The introverted or disabled person through obsessed with mobile devices to alleviate negative emotions because they are afraid of communicating with others, which build a virtual relationship on the surface to release their negative feelings. 
 
-## Reference:
+Reference:
+
 Tang, J.-H., Chen, M.-C., Yang, C.-Y., Chung, T.-Y., & Lee, Y.-A. (2016). Personality traits, interpersonal relationships, online social support, and Facebook addiction. Telematics and Informatics, 33(1), 102–108. Retrieved from https://doi.org/10.1016/j.tele.2015.06.003
 
 Gao, T., Li, J., Zhang, H., Gao, J., Kong, Y., Hu, Y., & Mei, S. (2018). The influence of alexithymia on mobile phone addiction: The role of depression, anxiety and stress. Journal of Affective Disorders, 225, 761–766. Retrieved from https://doi.org/10.1016/j.jad.2017.08.020
@@ -30,6 +31,21 @@ Blackwell, D., Leaman, C., Tramposch, R., Osborne, C., & Liss, M. (2017). Extrav
 * Even friends accompany people still addicted to the mobile phone for entertainment and maintain, building the online relationship;
 * Majority of inhabitants tried to use manage applications to control themselves spend too much time on mobile.
 
+# Stand-up
+In this week’s stand-up, we introduced our concept, which is to develop a wearable device that can connect to an application to reduce the time that youngster speed on their mobile phone. 
+According to the conversation, there are feedbacks that we got contains the benefits and drawbacks of this device:
+
+### The benefit:
+* Can reduce the time that spends on their mobile phone to some extent.
+* Vibration is a good way to remind people.
+
+### The disadvantage:
+* Similar to some existing applications.
+* This device more like “force” user to do but not themselves willing to do.
+
+### Suggestion:
+
+Do not focus on developing an application and “force” user to lock the phone but try some other directions. For example, provide those youngsters who addict to their phone an attractive chance to take part in some activities or make friends in real life.
 
 # Questionnaire Raw Data
 
@@ -84,18 +100,3 @@ I prefer building friendship in the real world, online friendship is easier to m
 4. use the application to remind me in setting period;
 5. sleep and travel.
 
-# Stand-up
-In this week’s stand-up, we introduced our concept, which is to develop a wearable device that can connect to an application to reduce the time that youngster speed on their mobile phone. 
-According to the conversation, there are feedbacks that we got contains the benefits and drawbacks of this device:
-
-The benefit:
-* Can reduce the time that spends on their mobile phone to some extent.
-* Vibration is a good way to remind people.
-
-The disadvantage:
-* Similar to some existing applications.
-* This device more like “force” user to do but not themselves willing to do.
-
-Suggestion:
-
-Do not focus on developing an application and “force” user to lock the phone but try some other directions. For example, provide those youngsters who addict to their phone an attractive chance to take part in some activities or make friends in real life.
