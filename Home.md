@@ -27,7 +27,8 @@ We chose mobile addiction as our domain since mobile addiction is a universal ph
 
 From the questionnaire and interview that we gathered, we comprehend that the target audience of our design opportunity mainly is teenagers. Also, social media is a predictor that why people have an addictive cycle to the mobile phone. Almost every candidate proposed that they don’t expect to spend too much time on social media. Thus, we come up a time-managing application to track time usage on the phone and voluntary block information from social media.
 
-* **Phase 3: Change our concept to a new concept, implement by RFduino.**
+* **Phase 3: Change our concept to a new concept, implement by RFduino.** 
+
 At this stage, we conduct surveys and research in relevant fields based on the guidance of the instructors and the brainstorming activities within the group. After collecting relevant data and comparing existing solutions, our team compiled a new concept brain map (see: week 11 Revised Version of Concept Map). After sorting out the design direction, we redesigned the questionnaire and selected the target audience to conduct research activities, which was used as an important basis to select the final concept prototype. Finally, based on the survey results, we used the mobile phone case as the final prototype carrier, and based on this, we carried out the design of related digital prototypes and physical interaction parts. When choosing the right hardware device, we considered Raspberry Pi, RFduino and ARdunio. After comparison and evaluation, our team finally chose to use RFduino as the main physical interaction component.
 
 ### Week 9
