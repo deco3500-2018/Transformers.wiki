@@ -25,5 +25,11 @@ Welcome to the Transformers wiki!
 * Development
 * User testing
 
+### Week 13
+* Design of the physical prototype
+* Future improvement
+* Poster
+* Brochure
+
 # Poster
 ![](https://github.com/deco3500-2018/Transformers/blob/master/poster.jpg?raw=true)
