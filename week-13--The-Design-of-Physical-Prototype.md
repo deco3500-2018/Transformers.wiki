@@ -11,8 +11,10 @@ Our team plans to use physical prototypes as a carrier for concepts, with a focu
 
 The initial hypothesis of our group is to create a prototype of the mobile phone case that simulates the following figure, which consists of two parts, one is to display the light function of different colours, and the other is the display which can display different expression packs.
 
+  
 
-图片。。
+![Basic Prototype](https://github.com/deco3500-2018/Transformers/blob/master/images/IMG_8763.JPG)
+  
 
 
 The entire device is divided into two parts, one is an internal structure that contains the transformed lights controlled by RFdunio. One is an external structure, mainly to simulate the production of a mobile phone case.
