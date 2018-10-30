@@ -27,7 +27,7 @@ Welcome to the Transformers wiki!
 * [User testing](https://github.com/deco3500-2018/Transformers/wiki/Week-12-User-Testing)
 
 ### Week 13
-* [Design of the physical prototype]
+* [Design of the physical prototype](https://github.com/deco3500-2018/Transformers/wiki/week-13--The-Design-of-Physical-Prototype)
 * [Future improvement]
 * [Poster]
 * [Brochure]
