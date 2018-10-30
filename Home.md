@@ -8,7 +8,16 @@ Our Purpose is to tackle the issue that people addicted to social media, our des
 
 We look forward to building a system to link a physical device with the demonstration for two people to display their status and they could witness other people's change through the physical way such as rings, water bottle or something else. In order to achieve our idea, we will make more effort on further research aspects.
 
-## Progress Ducumentation
+## Progress Documentation
+### Summary
+Our design process could be divided into three phases:
+
+* Phase 1:
+Study and Research the domain (mobile addiction)
+
+* Phase 2:
+Come up with our first concept and develop a low-fidelity prototype by Adobe XD
+* Phase 3:
 ### Week 9
 * [General Research](https://github.com/deco3500-2018/Transformers/wiki/Week-9-Research)
 * [Interview](https://github.com/deco3500-2018/Transformers/wiki/Week-9-Research)
