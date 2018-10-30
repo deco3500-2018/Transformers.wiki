@@ -27,3 +27,13 @@ observe whether user can finish the task smoothly, focus on the facial expressio
 * Let the phone case can connect with Facebook, only when you meet people who are your Facebook friends or in your "people you may know" list, the phone case will work. This can avoid some awkward situation, people who are your Facebook friends or in your recommendation list usually have something in common with you.
 
 # Observation and interview raw data
+
+* Interviewee 1
+
+1. In the process I want to know how to adjust different lights. Is it possible to turn on the lights when the distance of fb's friends is close?
+
+2. It is very fun.  
+
+3. Yes, I would like to have a display that shows my mood so that I don't want to talk to people around me or feel sad.
+
+4. More want to see the mobile phone application you built, it is more interesting if the color of the phone case can be selected in the application.
