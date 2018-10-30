@@ -20,6 +20,8 @@ Our design process could be divided into three phases:
 * **Phase 1:**
 Study and Research the domain (mobile addiction)
 
+We chose mobile addiction as our domain since mobile addiction is a universal phenomenon and people of our age more likely to addict to mobile phones. We did the research and found out that the personal characteristics, attachment style is related to mobile addiction. Moreover, we interviewed some young people and asked them to help us finish the online survey. According to the data that we obtained, the weak self-control is the main factor that young people addicted to the mobile phone. Based on this, we came up with a concept which is developing a system to track the time user spends on their phone and user can choose to lock their phone if they want.
+
 * **Phase 2:**
 Come up with our first concept and develop a low-fidelity prototype by Adobe XD
 
