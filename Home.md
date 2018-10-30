@@ -19,7 +19,7 @@ Study and Research the domain (mobile addiction)
 Come up with our first concept and develop a low-fidelity prototype by Adobe XD
 
 * **Phase 3:**
-
+Change our concept to a new concept, implement by RFduino.
 
 ### Week 9
 * [General Research](https://github.com/deco3500-2018/Transformers/wiki/Week-9-Research)
