@@ -51,7 +51,7 @@ The user can use the prototype smoothly, and she can change the two different mo
 4. The color of the light can be more, or there are other ways to replace the display of the light. The lights are sometimes glaring.
 
 
-> Interview 5
+> Interviewee 5
 1. Not really actually. Before user testing, you provide a detailed introduction of your concept. On the other hand, I could clearly comprehend your purpose via poster and brochure.
 2. From functional aspects, the prototype achieves it. However, the aesthetics the prototype need more focus on the design of the phone case.
 3. Absolutely, I like your idea and I want to have a try if the prototype produced and the design of phone case could be more attractive.
