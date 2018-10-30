@@ -22,7 +22,8 @@ Welcome to the Transformers wiki!
 * [Stand-up]
 
 ### Week 12
-* [Development]
+* [Development-Project description](https://github.com/deco3500-2018/Transformers/wiki/week-12-Project-Description)
+* [Scenario](https://github.com/deco3500-2018/Transformers/wiki/week-12-Project-Description)
 * [User testing]
 
 ### Week 13
