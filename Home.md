@@ -3,33 +3,33 @@ Welcome to the Transformers wiki!
 ## Progress
 ### Week 9
 * [General Research](https://github.com/deco3500-2018/Transformers/wiki/Week-9-Research)
-* Interview
-* Online Survey
+* [Interview](https://github.com/deco3500-2018/Transformers/wiki/Week-9-Research)
+* [Online Survey](https://github.com/deco3500-2018/Transformers/wiki/Week-9-Research)
 * [Low-fidelity prototype (Adobe XD)](https://github.com/deco3500-2018/Transformers/wiki/Week-9-Prototype-(Adobe-XD))
-* Stand-up
+* [Stand-up]
 
 ### Week 10
 * [Test Low-fidelity prototype](https://github.com/deco3500-2018/Transformers/wiki/Week-10-Evaluation)
-* Analyse the raw data from the test
-* Feedback from test
+* [Analyse the raw data from the test](https://github.com/deco3500-2018/Transformers/wiki/Week-10-Evaluation)
+* [Feedback from test](https://github.com/deco3500-2018/Transformers/wiki/Week-10-Evaluation)
 
 ### Week 11
-* General Research
-* Online survey
-* Requirements
-* Revise the concept 
-* Sketch scenario of use
-* Stand-up
+* [General Research](https://github.com/deco3500-2018/Transformers/wiki/Week-11-Further-Research-and-Requirements)
+* [Online survey](https://github.com/deco3500-2018/Transformers/wiki/Week-11-Further-Research-and-Requirements)
+* [Requirements](https://github.com/deco3500-2018/Transformers/wiki/Week-11-Further-Research-and-Requirements)
+* [Revise the concept] 
+* [Sketch scenario of use]
+* [Stand-up]
 
 ### Week 12
-* Development
-* User testing
+* [Development]
+* [User testing]
 
 ### Week 13
-* Design of the physical prototype
-* Future improvement
-* Poster
-* Brochure
+* [Design of the physical prototype]
+* [Future improvement]
+* [Poster]
+* [Brochure]
 
 # Poster
 ![](https://github.com/deco3500-2018/Transformers/blob/master/poster.jpg?raw=true)
