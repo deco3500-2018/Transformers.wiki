@@ -79,3 +79,13 @@ It is easy for the user to use this prototype, and during the process, she looks
 > Observation:
 
 The user is satisfied with prototype and inquiry more things on the production of the phone case and how to link this device with Facebook.
+
+> Interviewee 6
+1.	Sometimes need to consider which light represent which kinds of mood may confuse for me. If there have real emoji could demonstrate on phone case.
+2.	Partially achieved my expectation.
+3.	Maybe. To be honest I’m not sure about that if I’m an introverted person really could communicate with people who I don’t know even I know in the real world.
+4.	The device could be d connected to the application on the phone, and user could control the current state through the application which is more easy for them to use.
+
+> Observation:
+
+User feel confused that don’t remember which light represent which light and if they don’t have an introduction it will be mess for him. 
