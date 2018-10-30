@@ -45,4 +45,5 @@ observe whether user can finish the task smoothly, focus on the facial expressio
 4. I think you can add more colours, and people will not be satisfied with happy and mad, other emotions like blue, grey should be added to present different mood.
 
 * Observation
+
 The user can use the prototype smoothly, and she can change the two different modes. But her facial expression looks like a little embarrassing when our team member start talking to her (after they both set the “green light”). 
