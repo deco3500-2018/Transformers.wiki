@@ -17,7 +17,13 @@ observe whether user can finish the task smoothly, focus on the facial expressio
 4. Please give some suggestions to help us improve our prototype.
 
 # Feedback we obtain
+* The colours are too few, need more colours to represent different mood.
+* Young people fond of using emojis to represent their emotion.
+* It is awkward if two people's phone case display the green light and start talking, but they do not have a common topic to communicate.
 
 # Improvement
+* Add a screen on the phone case which can display the emoji that user choose.
+* Add more colours such as blue to represent sad.
+* Let the phone case can connect with Facebook, only when you meet people who are your Facebook friends or in your "people you may know" list, the phone case will work. This can avoid some awkward situation, people who are your Facebook friends or in your recommendation list usually have something in common with you.
 
 # Observation and interview raw data
