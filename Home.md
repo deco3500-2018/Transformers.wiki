@@ -29,8 +29,8 @@ Welcome to the Transformers wiki!
 ### Week 13
 * [Design of the physical prototype](https://github.com/deco3500-2018/Transformers/wiki/week-13--The-Design-of-Physical-Prototype)
 * [Future improvement](https://github.com/deco3500-2018/Transformers/wiki/Week-13-Future-Improvements)
-* [Poster]
-* [Brochure]
+* [Poster](https://github.com/deco3500-2018/Transformers/wiki/week-13-Poster-&-Brochure)
+* [Brochure](https://github.com/deco3500-2018/Transformers/wiki/week-13-Poster-&-Brochure)
 
 # Poster
 ![](https://github.com/deco3500-2018/Transformers/blob/master/poster.jpg?raw=true)
