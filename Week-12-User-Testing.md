@@ -50,6 +50,16 @@ The user can use the prototype smoothly, and she can change the two different mo
 3. Yes! If I see someone using such a smart phone case, I will feel cool and will go up to talk to him.
 4. The color of the light can be more, or there are other ways to replace the display of the light. The lights are sometimes glaring.
 
+> Interviewee 4
+
+1. It is easy to use I think, and I do not feel confused at all.
+2. This is a new idea which is exciting and fun to use, and I think it reached my expectation.
+3. Yes, I think this phone case can. Because this can help you know the emotion of the people you may talk to and can avoid some unnecessary situation.
+4. Do you know that people in our generation love to use memes and emojis to represent our emotion and mood? I think you can change the light to a screen which displays the emojis or memes.
+
+> Observation:
+
+It is easy for the user to use this prototype, and during the process, she looks happy and positive, when she changes the lights, she looks like surprised.
 
 > Interviewee 5
 1. Not really actually. Before user testing, you provide a detailed introduction of your concept. On the other hand, I could clearly comprehend your purpose via poster and brochure.
