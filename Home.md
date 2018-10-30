@@ -17,8 +17,8 @@ Welcome to the Transformers wiki!
 * [General Research](https://github.com/deco3500-2018/Transformers/wiki/Week-11-Further-Research-and-Requirements)
 * [Online survey](https://github.com/deco3500-2018/Transformers/wiki/Week-11-Further-Research-and-Requirements)
 * [Requirements](https://github.com/deco3500-2018/Transformers/wiki/Week-11-Further-Research-and-Requirements)
-* [Revise the concept] 
-* [Sketch scenario of use]
+* [Revise the concept](https://github.com/deco3500-2018/Transformers/wiki/Week-11-Revised-Version-of-Design) 
+* [Revise concept map]
 * [Stand-up]
 
 ### Week 12
