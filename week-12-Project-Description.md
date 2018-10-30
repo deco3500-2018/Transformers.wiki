@@ -18,7 +18,7 @@ One day, when they in the same classroom, they found out the emoji displayed on 
 After that, they become good friends and share their life with each other. 
 ![](https://github.com/deco3500-2018/Transformers/blob/master/images/scenario.png?raw=true)
 
-# Set Up
+# Code Guide
 In order to achieve our concept, we set up two device in two file of Arduino named social_host and social_device. Then we initiaized the Rfdunio in two file. Like below:
 
 `device_t role = DEVICE0;`
