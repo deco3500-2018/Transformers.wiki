@@ -9,12 +9,15 @@ There were two people, and they chose the same university and the same professio
 
 ![](https://github.com/deco3500-2018/Transformers/blob/master/images/WechatIMG630.jpeg?raw=true)
 
-Friend One: 
-He is in a good mood today, so he opens the function of "I want to chat with people around" and chooses the expression of the "GREEN". This time, his mobile phone case shows the green light. 
+Person One: 
+He is in a good mood today, so he opens the function of "I want to chat with people around" and chooses the expression of the "GREEN" to represent his mood. This time, his mobile phone case shows the green light. 
 
-Friends Two: 
-He is in a mood today, so he opened the "I want to chat with people" function, and chose to represent their mood expression. This time, his mobile phone case shows the green light. 
+
 ![](https://github.com/deco3500-2018/Transformers/blob/master/images/1.jpeg)
+
+Person Two: 
+He is not in a mood today, so he opened the "I do not want to chat with people" function, and choose the expression of the "RED" to represent the mood expression. This time, his mobile phone case shows the red light. 
+
 ![](https://github.com/deco3500-2018/Transformers/blob/master/images/2.jpeg)
 
 # Interaction Scheme
