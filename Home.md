@@ -25,6 +25,8 @@ We chose mobile addiction as our domain since mobile addiction is a universal ph
 * **Phase 2:**
 Come up with our first concept and develop a low-fidelity prototype by Adobe XD
 
+From the questionnaire and interview that we gathered, we comprehend that the target audience of our design opportunity mainly is teenagers. Also, social media is a predictor that why people have a addictive cycle to mobile phone. Almost every candidates proposed that they don’t not expected to spend too much time on social media. Thus, we come up a time-managing application to track time usage on the phone and voluntary block information from social media.
+
 * **Phase 3:**
 Change our concept to a new concept, implement by RFduino.
 
