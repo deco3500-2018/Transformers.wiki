@@ -28,24 +28,25 @@ observe whether user can finish the task smoothly, focus on the facial expressio
 
 # Observation and interview raw data
 
-* Interviewee 1
+> Interviewee 1
 1. In the process I want to know how to adjust different lights. Is it possible to turn on the lights when the distance of fb's friends is close?
 2. It is very fun.  
 3. Yes, I would like to have a display that shows my mood so that I don't want to talk to people around me or feel sad.
 4. More want to see the mobile phone application you built, it is more interesting if the color of the phone case can be selected in the application.
 
-*  Interviewee 2
+> Interviewee 2
 1. Not confused, this prototype is easy to use, just press the button and change the mode.
 2. I have no idea actually, this idea is interesting, but it is still a little bit awkward that two people do not know each other to talk in my perspective.
 3. It can contribute to some extent, but I think it still depends on the personal characteristics, shy people may be still too shy to talk, they may set the “red light”.
 4. I think you can add more colours, and people will not be satisfied with happy and mad, other emotions like blue, grey should be added to present different mood.
 
-* interviewee 3
+> Interviewee 3
 1. Can I just choose to display the emoticon package? I don't really like to keep lighting up.
 2. Completely reached. It is a good understanding of the function of this phone case.
 3. Yes! If I see someone using such a smart phone case, I will feel cool and will go up to talk to him.
 4. The color of the light can be more, or there are other ways to replace the display of the light. The lights are sometimes glaring.
 
-* Observation
+> Observation
 
 The user can use the prototype smoothly, and she can change the two different modes. But her facial expression looks like a little embarrassing when our team member start talking to her (after they both set the “green light”). 
+
