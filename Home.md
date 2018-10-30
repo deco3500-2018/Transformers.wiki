@@ -24,7 +24,7 @@ Welcome to the Transformers wiki!
 ### Week 12
 * [Development-Project description](https://github.com/deco3500-2018/Transformers/wiki/week-12-Project-Description)
 * [Scenario](https://github.com/deco3500-2018/Transformers/wiki/week-12-Project-Description)
-* [User testing]
+* [User testing](https://github.com/deco3500-2018/Transformers/wiki/Week-12-User-Testing)
 
 ### Week 13
 * [Design of the physical prototype]
