@@ -38,3 +38,29 @@ Welcome to the Transformers wiki!
 # Brochure
 ![](https://github.com/deco3500-2018/Transformers/blob/master/brochure-page1.jpg?raw=true)
 ![](https://github.com/deco3500-2018/Transformers/blob/master/brochure-page2.jpg?raw=true)
+
+# Team contribution
+**Siying hu**
+* Questionnaire & Interview
+* Design and test low-fidelity prototype 
+* Research and analysis
+* Concept map 
+* Coding of the prototype
+* Physical design of the prototype
+* Poster & brochure
+
+**Yue Feng**
+* Questionnaire & Interview
+* Design and test low-fidelity prototype
+* Research and analysis
+* Stand-up
+* Coding of the prototype 
+* Phone case diagram
+
+**Shiqi Zheng**
+* Questionnaire & Interview
+* Design and test low-fidelity prototype
+* Research and analysis
+* Coding of the prototype
+* Scenario
+* Showcase and future directions
